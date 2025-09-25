@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University Event Management System</title>
+</head>
+<body>
+    <h1>Welcome to University Event Management System!</h1>
+    <nav>
+        <a href="{% url 'student_register' %}">Student Register</a> |
+        <a href="{% url 'organizer_register' %}">Organizer Register</a> |
+        <a href="{% url 'login' %}">Login</a> |
+        <a href="{% url 'event_list' %}">Events</a>
+    </nav>
+</body>
+</html>

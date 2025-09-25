@@ -1,0 +1,8 @@
+<h1>Create Event</h1>
+<form method="post">
+  {% csrf_token %}
+  <p>Title: <input type="text" name="title"></p>
+  <p>Description: <textarea name="description"></textarea></p>
+  <p>Date: <input type="date" name="date"></p>
+  <button type="submit">Create Event</button>
+</form>
